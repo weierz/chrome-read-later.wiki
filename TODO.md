@@ -6,3 +6,4 @@
   - [ ] Current time.
   - [ ] Video screen size.
   - [ ] Video/Audio play speed.
+- Store favicon as Base64
