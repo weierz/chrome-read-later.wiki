@@ -22,4 +22,4 @@
 - [ ] set current time
 - [ ] autoplay
 * Fix Bug
-- [ ] Lost focus on mouse right click
+- [x] Lost focus on mouse right click
