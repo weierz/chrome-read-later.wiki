@@ -1,0 +1,4 @@
+- [X] Status bar
+- [ ] History Page
+- [ ] Status Bar hover to show more items
+- [ ] Natural scrolling like text editor
